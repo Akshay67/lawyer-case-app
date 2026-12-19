@@ -81,7 +81,7 @@ export default function NewCasePage() {
 
         {error && <p className="text-sm text-red-600">{error}</p>}
 
-        <button disabled={saving} className="w-full rounded bg-slate-900 p-2 text-white disabled:opacity-50">
+        <button disabled={saving} className="w-full rounded bg-navy-900 p-2 text-white disabled:opacity-50">
           {saving ? 'Saving...' : 'Save case'}
         </button>
       </form>

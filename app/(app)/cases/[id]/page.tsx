@@ -225,7 +225,7 @@ function CaseContent() {
               This becomes the case&apos;s next hearing date. Leave it empty if no date is fixed yet (this clears the old date).
             </span>
           </label>
-          <button disabled={savingH} className="rounded bg-slate-900 px-4 py-2 text-white disabled:opacity-50">
+          <button disabled={savingH} className="rounded bg-navy-900 px-4 py-2 text-white disabled:opacity-50">
             {savingH ? 'Saving...' : 'Save update'}
           </button>
         </form>

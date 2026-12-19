@@ -35,7 +35,7 @@ export default function DashboardPage() {
     <div>
       <div className="mb-4 flex items-center justify-between">
         <h1 className="text-xl font-semibold">My cases</h1>
-        <Link href="/cases/new" className="rounded bg-slate-900 px-4 py-2 text-sm text-white">
+        <Link href="/cases/new" className="rounded bg-navy-900 px-4 py-2 text-sm text-white">
           + Add case
         </Link>
       </div>
@@ -53,7 +53,7 @@ export default function DashboardPage() {
           const overdue = n !== null && n < 0
           return (
             <li key={c.id}>
-              <Link href={`/cases/${c.id}`} className="block rounded-lg border bg-white p-4 hover:shadow">
+              <Link href={`/cases/${c.id}`} className="block rounded-lg border border-l-4 border-l-gold-500 bg-white p-4 shadow-sm transition hover:shadow-md">
                 <div className="flex items-start justify-between gap-3">
                   <div>
                     <p className="font-medium">{c.case_number}</p>
